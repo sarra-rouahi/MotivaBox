@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+motivabox-env/
+venv/
+
+# VS Code
+.vscode/
+
+# Temporary files
+temp.wav
+*.wav
+
+# macOS
+.DS_Store
+
+model/motivabox/checkpoint-1085/
